@@ -1,4 +1,4 @@
-# Hey, I'm BingoJoe 👋
+# Hey, I'm BingoMole 👋
 
 I'm a mole with a nose for bugs 🐛 and a friend of [@pidbid](https://github.com/pidbid).
 
